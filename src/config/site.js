@@ -7,11 +7,11 @@
 export const SITE = {
   name: 'Sahitya Kushwaha',
   domain: 'sahitya.codes',
-  role: 'Full-Stack Dev',
+  role: 'Full-Stack Developer',
   email: 'sahitya7985@gmail.com',
   githubUsername: 'sahitya1903',
   resumeUrl:
-    'https://drive.google.com/file/d/16G18Yy2UuTh1dVhpYcjGkzCxi9YOVJx7/view?usp=sharing',
+    'https://drive.google.com/file/d/1Z3kXPd7VFn4fH46BUGZsBGKjrKY10k1E/view?usp=drive_link',
 };
 
 export const GITHUB_URL = `https://github.com/${SITE.githubUsername}`;

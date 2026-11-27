@@ -10,9 +10,9 @@ import {
 /* Count-up figures in the hero stat row. */
 export const HERO_STATS = [
   { value: 2, label: 'Years Coding', suffix: '+' },
-  { value: 5, label: 'Projects', suffix: '+' },
-  { value: 1200, label: 'GitHub Contributions', suffix: '+' },
-  { value: 15, label: 'Tech Stack Tools', suffix: '+' },
+  { value: 10, label: 'Projects', suffix: '+' },
+  { value: 1500, label: 'GitHub Contributions', suffix: '+' },
+  { value: 20, label: 'Tech Stack Tools', suffix: '+' },
 ];
 
 /* Skill logos for the auto-scrolling marquee (grayscale at rest, colour on hover). */
