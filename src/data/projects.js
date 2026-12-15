@@ -5,11 +5,34 @@
 ───────────────────────────────────────────────────────────── */
 export const ALL_PROJECTS = [
   {
+    id: 'resume-syncer',
+    title: 'Resume Syncer',
+    subtitle: 'Automated Overleaf Resume Syncer',
+    desc: 'Published GitHub Actions Marketplace action that syncs resume PDFs and LaTeX from Overleaf with a headless Selenium scraper, skips unchanged runs, commits without conflicts, updates Google Drive in place, and supports multiple resumes.',
+    tags: ['Python', 'GitHub Actions', 'Selenium', 'Google Drive API', 'Git'],
+    accent: '#C2410C',
+    github: 'https://github.com/sahitya1903/resume-syncer',
+    live: 'https://github.com/marketplace/actions/overleaf-resume-syncer',
+    liveLabel: 'Marketplace',
+    category: ['DevOps'],
+  },
+  {
+    id: 'roomify',
+    title: 'Roomify',
+    subtitle: 'Stay Listings & Reviews Platform',
+    desc: 'Airbnb-style MVC listings and reviews app with search, filters, sorting, Passport.js auth, Mapbox maps and Cloudinary photos, hardened with CSP, CSRF and rate limiting, end-to-end tested, and shipped as a Docker image via GitHub Actions.',
+    tags: ['Node.js', 'Express 5', 'MongoDB', 'Docker', 'Mapbox', 'Cloudinary', 'EJS', 'Bootstrap', 'Passport.js'],
+    accent: '#1D4ED8',
+    github: 'https://github.com/sahitya1903/roomify',
+    live: 'https://roomify.azurewebsites.net/',
+    category: ['Full-Stack', 'Node.js'],
+  },
+  {
     id: 'loot',
     title: 'Loot',
     subtitle: 'Hyperlocal Real-Time Discovery Platform',
-    desc: 'Full-stack npm-workspaces monorepo (Next.js 16, Express 5, MongoDB, Expo React Native) with 2dsphere geospatial feeds, phone-OTP JWT auth, QR/text claim redemptions, Redis/BullMQ alert pipelines, and Socket.io live stock updates.',
-    tags: ['Next.js 16', 'Express 5', 'MongoDB', 'Redis', 'BullMQ', 'Socket.io', 'React Native', 'Zod'],
+    desc: 'Express 5 API, Next.js 16 website and Expo Android app in one monorepo: geospatial feeds, phone-OTP auth, QR claims, Socket.io live stock, BullMQ push alerts, Razorpay plans, moderation and AI recommendations. Built and CI-tested; launch pending.',
+    tags: ['Next.js 16', 'React Native', 'Express 5', 'MongoDB', 'Redis', 'Socket.io', 'BullMQ', 'Razorpay'],
     accent: '#6D28D9',
     github: 'https://github.com/sahitya1903/loot',
     live: null,
@@ -27,34 +50,11 @@ export const ALL_PROJECTS = [
     category: ['Full-Stack', 'React', 'Node.js'],
   },
   {
-    id: 'resume-syncer',
-    title: 'Resume Syncer',
-    subtitle: 'Automated Overleaf Resume Syncer',
-    desc: 'Published GitHub Actions Marketplace action automating a 5-stage pipeline: Selenium Overleaf scraping, Git commits, Google Drive sync, and portfolio updates using Service Account credentials.',
-    tags: ['Python', 'GitHub Actions', 'Selenium', 'Google Drive API', 'Git'],
-    accent: '#C2410C',
-    github: 'https://github.com/sahitya1903/resume-syncer',
-    live: 'https://github.com/marketplace/actions/overleaf-resume-syncer',
-    liveLabel: 'Marketplace',
-    category: ['DevOps'],
-  },
-  {
-    id: 'roomify',
-    title: 'Roomify',
-    subtitle: 'Hotel Booking Platform',
-    desc: 'Full-stack hotel booking and sharing platform built with MVC. Features Passport.js auth, Mapbox geocoding, Cloudinary image resizing, Docker containerization, and GitHub Actions CI/CD to Docker Hub.',
-    tags: ['Node.js', 'Express.js', 'MongoDB', 'EJS', 'Bootstrap', 'Docker', 'Mapbox', 'Cloudinary'],
-    accent: '#1D4ED8',
-    github: 'https://github.com/sahitya1903/roomify',
-    live: 'https://roomify.azurewebsites.net/',
-    category: ['Full-Stack', 'Node.js'],
-  },
-  {
     id: 'speech-detection',
     title: 'Speech-Based Depression Detection',
     subtitle: 'Graph Neural Networks on Clinical Speech',
-    desc: 'Speaker-independent 5-fold CV pipeline over 189 DAIC-WOZ clinical interviews using leak-free 3.0s acoustic-prosodic windows (COVAREP, eGeMAPS, Praat CPPS, linguistic cues), BiLSTM (0.642 UAR), and a TorchScript-ready RGAT GNN.',
-    tags: ['Python', 'PyTorch', 'RGAT (GNN)', 'BiLSTM', 'openSMILE', 'Praat', 'TorchScript'],
+    desc: 'Speaker-independent nested 5-fold CV over 189 DAIC-WOZ interviews, turning leak-free 3.0s acoustic-prosodic windows into speech graphs. A TorchScript-ready RGAT with GraphCL and SAGPool (0.588 UAR, 0.623 AUC) matches classical baselines.',
+    tags: ['Python', 'PyTorch', 'RGAT (GNN)', 'GraphCL', 'BiLSTM', 'openSMILE', 'Praat', 'TorchScript'],
     accent: '#BE185D',
     github: 'https://github.com/sahitya1903/speech-detection',
     live: null,
@@ -130,8 +130,8 @@ export const ALL_PROJECTS = [
     id: 'webdev-MERN',
     title: 'Web Development with MERN & SQL',
     subtitle: 'MERN stack experiments',
-    desc: 'Curated collection of MERN stack and SQL practice projects. Covers core HTML/CSS, styling frameworks (Tailwind/Bootstrap), REST APIs, SQL, MongoDB relations, and React/Redux Toolkit.',
-    tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'SQL', 'Redux Toolkit'],
+    desc: 'Curated collection of MERN stack and SQL practice projects. Covers core HTML/CSS, styling frameworks (Tailwind/Bootstrap), REST APIs, SQL, MongoDB relations, React/Redux Toolkit, Next.js, Docker and CI/CD, plus a real-time chat app and an e-commerce backend.',
+    tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'SQL', 'Redux Toolkit', 'Next.js', 'Docker'],
     accent: '#047857',
     github: 'https://github.com/sahitya1903/webdev-MERN',
     live: null,
@@ -145,7 +145,7 @@ export const ALL_PROJECTS = [
     tags: ['React', 'Vite', 'JavaScript', 'CSS'],
     accent: '#9A3412',
     github: 'https://github.com/sahitya1903/todo-list',
-    live: null,
+    live: 'https://sahitya1903.github.io/todo-list',
     category: ['React', 'Vite', 'Frontend'],
   },
   {
@@ -173,7 +173,7 @@ export const ALL_PROJECTS = [
 ];
 
 /* Projects surfaced in the Home "featured" teaser, in display order. */
-export const FEATURED_IDS = ['loot', 'bidwise', 'resume-syncer'];
+export const FEATURED_IDS = ['resume-syncer', 'roomify', 'loot'];
 
 /** The featured subset, resolved from ALL_PROJECTS (keeps one source of truth). */
 export const featuredProjects = () =>
