@@ -11,7 +11,7 @@ import {
 export const HERO_STATS = [
   { value: 2, label: 'Years Coding', suffix: '+' },
   { value: 10, label: 'Projects', suffix: '+' },
-  { value: 1500, label: 'GitHub Contributions', suffix: '+' },
+  { value: 1700, label: 'GitHub Contributions', suffix: '+' },
   { value: 20, label: 'Tech Stack Tools', suffix: '+' },
 ];
 
